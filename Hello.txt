@@ -1,5 +1,5 @@
-hello my name is NAITIK parashar
-this is my first git experiment
-and I am learning version control
-this is my new feature branch
-feature development is in process
+Hello, my name is NAITIK parashar
+This is my first git experiment
+I am learning version control
+This is my new feature branch
+Feature development is in process
